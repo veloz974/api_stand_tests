@@ -1,4 +1,4 @@
-URL_SERVICE = " https://cnt-053ae31d-fe28-4d2f-82de-817d8c073497.containerhub.tripleten-services.com"
+URL_SERVICE = "https://cnt-cdcca824-a685-4df0-9243-7d1862871289.containerhub.tripleten-services.com"
 DOC_PATH = "/docs/"
 USERS_TABLE_PATH = "/api/db/resources/user_model.csv"
 CREATE_USER_PATH = "/api/v1/users/"
